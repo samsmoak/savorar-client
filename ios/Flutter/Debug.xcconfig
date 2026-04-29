@@ -1,0 +1,10 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"
+#include "Generated.xcconfig"
+
+// Google sign-in for iOS. Fill in with values from Google Cloud Console:
+// 1. Create an iOS OAuth 2.0 Client ID for bundle id `com.savorar.app`.
+// 2. SAVORAR_IOS_GOOGLE_CLIENT_ID = <iOS client id, e.g. 1234-abc.apps.googleusercontent.com>
+// 3. SAVORAR_IOS_GOOGLE_REVERSED_CLIENT_ID = the reversed-DNS form Google gives you.
+//    Note: the colon in `https://` cannot appear here. Just the reversed value.
+SAVORAR_IOS_GOOGLE_CLIENT_ID =
+SAVORAR_IOS_GOOGLE_REVERSED_CLIENT_ID =

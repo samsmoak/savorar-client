@@ -1,0 +1,290 @@
+{
+  "project_info": {
+    "project_number": "17256259689",
+    "project_id": "auragoclient",
+    "storage_bucket": "auragoclient.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17256259689:android:1e9f29f0b70f104673c2f8",
+        "android_client_info": {
+          "package_name": "com.aurago.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "17256259689-ejtoslrmmep03mvoa52ds1msqcvtvgp2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aurago.app",
+            "certificate_hash": "25c2b7a4c067f604d2aea870bb40df42658177f7"
+          }
+        },
+        {
+          "client_id": "17256259689-m373lq8jbs03ithq3qs4qjnj5fh5i4cd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aurago.app",
+            "certificate_hash": "b93bf985823255bdf0150d2bbe39c12a842004a6"
+          }
+        },
+        {
+          "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXyxwpLa3RAYY15nBbjbF1-ilKZ8ZMD8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "17256259689-104rek24ahtgit10jqn8lqmqgbj442vu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aurago.savorar"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17256259689:android:2ce82b818d66731873c2f8",
+        "android_client_info": {
+          "package_name": "com.aurago.auragoclient"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "17256259689-0rhivijk3m04t7jgs8cbokm816frtu3j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aurago.auragoclient",
+            "certificate_hash": "b93bf985823255bdf0150d2bbe39c12a842004a6"
+          }
+        },
+        {
+          "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXyxwpLa3RAYY15nBbjbF1-ilKZ8ZMD8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "17256259689-104rek24ahtgit10jqn8lqmqgbj442vu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aurago.savorar"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17256259689:android:2a4082234ef3dce773c2f8",
+        "android_client_info": {
+          "package_name": "com.aurago.auragorestaurant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "17256259689-3oqmv8ff75osik4csasshre83gjkk6nu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aurago.auragorestaurant",
+            "certificate_hash": "32a50464a9fee974fee417484c0a83dbc196d82e"
+          }
+        },
+        {
+          "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXyxwpLa3RAYY15nBbjbF1-ilKZ8ZMD8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "17256259689-104rek24ahtgit10jqn8lqmqgbj442vu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aurago.savorar"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17256259689:android:308a7b791c1b414073c2f8",
+        "android_client_info": {
+          "package_name": "com.aurago.crisisecho"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "17256259689-7ggonl541ip12f44p237528hpc4asd9c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aurago.crisisecho",
+            "certificate_hash": "bb4666bb74cca898bf23c1472d5aa45153bcf86b"
+          }
+        },
+        {
+          "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXyxwpLa3RAYY15nBbjbF1-ilKZ8ZMD8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "17256259689-104rek24ahtgit10jqn8lqmqgbj442vu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aurago.savorar"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17256259689:android:27dac1775a33a55173c2f8",
+        "android_client_info": {
+          "package_name": "com.aurago.savorar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "17256259689-86csivib687uvjvddm3fh6e0ue7b965e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aurago.savorar",
+            "certificate_hash": "bb4666bb74cca898bf23c1472d5aa45153bcf86b"
+          }
+        },
+        {
+          "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXyxwpLa3RAYY15nBbjbF1-ilKZ8ZMD8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "17256259689-104rek24ahtgit10jqn8lqmqgbj442vu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aurago.savorar"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17256259689:android:31e8c4988f7da37473c2f8",
+        "android_client_info": {
+          "package_name": "com.example.aurazone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "17256259689-5n1b6m4toi46sg521ck17vljpni7itkt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aurazone",
+            "certificate_hash": "b93bf985823255bdf0150d2bbe39c12a842004a6"
+          }
+        },
+        {
+          "client_id": "17256259689-i3ur8t93om67du94kt219i5899qm4uks.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aurazone",
+            "certificate_hash": "32a50464a9fee974fee417484c0a83dbc196d82e"
+          }
+        },
+        {
+          "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXyxwpLa3RAYY15nBbjbF1-ilKZ8ZMD8Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "17256259689-6famptb5n1s7e3npavtrhrnqd6pt51lm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "17256259689-104rek24ahtgit10jqn8lqmqgbj442vu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aurago.savorar"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
